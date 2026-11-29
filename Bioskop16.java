@@ -13,6 +13,7 @@ public class Bioskop16 {
         penonton[2][0] = "Eka";
         penonton[2][1] = "Farhan";
         penonton[3][0] = "Gisel";
+        penonton[3][1] = "Hana";
 
         System.out.println("=== Daftar Penonton ===");
         System.out.printf("%s \t %s\n", penonton[0][0], penonton[0][1]);
@@ -20,5 +21,35 @@ public class Bioskop16 {
         System.out.printf("%s \t %s\n", penonton[2][0], penonton[2][1]);
         System.out.printf("%s \t %s\n", penonton[3][0], penonton[3][1]);
 
+        System.out.println("\n=== Panjang Baris (for loop) ===");
+        System.out.println("Jumlah baris: " + penonton.length);
+        for (int i = 0; i < penonton.length; i++) {
+            System.out.println("Panjang baris ke-" + (i + 1) + ": " + penonton[i].length);
+        }
+
+        System.out.println("\n=== Panjang Baris (foreach loop) ===");
+        System.out.println("Jumlah baris: " + penonton.length);
+        for (String[] barisPenonton : penonton) {
+            System.out.println("Panjang baris: " + barisPenonton.length);
+        }
+
+        System.out.println("\n=== Penonton pada baris ke-3 (for loop) ===");
+        for (int i = 0; i < penonton[2].length; i++) {
+            System.out.println(penonton[2][i]);
+        }
+
+        System.out.println("\n=== Penonton pada baris ke-3 (foreach loop) ===");
+        for (String i : penonton[2]) {
+            System.out.println(i);
+        }
+
+        System.out.println("\n=== Penonton Setiap Baris (String.join) ===");
+        for (int i = 0; i < penonton.length; i++) {
+            System.out.println("Penonton pada baris ke-" + (i + 1) + ": " + String.join(", ", penonton[i]));
+        }
+
+        input.close();
     }
 }
+
+    
