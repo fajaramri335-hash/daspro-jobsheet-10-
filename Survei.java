@@ -1,6 +1,6 @@
 import java.util.Scanner;
 
-public class AnalisisSurvei {
+public class Survei {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
         int[][] data = new int[10][6];
